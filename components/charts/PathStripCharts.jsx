@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { mergeColor, COLORS } from "../lib/metrics";
+import { mergeColor, COLORS } from "../../lib/metrics";
 
 // 위상 궤적(PathChart)과 점 분포(StripChart) — 의존성 없는 SVG. 렌더 폭을 viewBox로 써서 글자 크기가 화면 폭과 무관.
 const M = { l: 48, r: 16, t: 14, b: 34 };

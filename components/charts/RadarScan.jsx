@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { mergeColor, COLORS } from "../lib/metrics";
+import { mergeColor, COLORS } from "../../lib/metrics";
 
 // 레이더 스캔 — α를 240° 게이지 호 위에 펼치고, 한글/코드/반복률을 반지름으로 그린 네온 극좌표 차트.
 // 빔이 현재 α를 가리키고, 호 위의 눈금을 누르면 그 α로 이동한다. 모든 값은 실제 생성 텍스트에서 계산된 것.

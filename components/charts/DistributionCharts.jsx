@@ -1,7 +1,7 @@
 "use client";
 import { useMemo, useState } from "react";
-import { COLORS, mergeColor } from "../lib/metrics";
-import { useWidth } from "./Charts2";
+import { COLORS, mergeColor } from "../../lib/metrics";
+import { useWidth } from "./PathStripCharts";
 
 // 심화 분석 차트 4종 — 웹 조사에서 가져온 원칙을 적용:
 //  히트맵: 0 기준 대칭 범위 + 색각이상 안전 발산 팔레트(주황빨강↔하늘), 무지개 금지, 셀은 호버로 값 판독
